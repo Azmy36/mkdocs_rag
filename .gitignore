@@ -1,0 +1,14 @@
+__pycache__/ 
+*.pyc 
+*.pyo 
+*.pyd 
+env/ 
+venv/ 
+*.dll 
+*.so 
+*.dylib 
+*.bin 
+*.npy 
+*.lock 
+.idea/ 
+.vscode/ 
